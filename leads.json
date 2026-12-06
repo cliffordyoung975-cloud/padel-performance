@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50775153",
+    "url": "https://news.ycombinator.com/item?id=50775153",
+    "name": "@JMiao — Tell HN: Alan Kay's domain, squeakland.org, redirects to a suspicious website",
+    "source": "HackerNews",
+    "snippet": "Tell HN: Alan Kay's domain, squeakland.org, redirects to a suspicious website\nHis personal website, cited in his Wikipedia entry, redirected me to what looks like a Vietnamese sports streaming website. No idea of the malware or security risk. How is this practice not punishable by internet lashing?\nThe redirected website is https:&#x2F;&#x2F;xoilaczlz.cc&#x2F;",
+    "trigger": "starter",
+    "context": "1 comments",
+    "stage": "inbox",
+    "created": 1796488430000,
+    "discovered": 1796570133514,
+    "score": 23,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50773852",
     "url": "https://news.ycombinator.com/item?id=50773852",
     "name": "@helaoban — Ask HN: How do I reach a human being at Microsoft to fix a problem?",
