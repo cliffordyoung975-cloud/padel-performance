@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50796567",
+    "url": "https://news.ycombinator.com/item?id=50796567",
+    "name": "@directevolve — Waking up to an AI-sourced spam call from Microsoft",
+    "source": "HackerNews",
+    "snippet": "Waking up to an AI-sourced spam call from Microsoft\n6:45 am. I woke up to my phone ringing. An unknown Seattle number, 206 777 4729. I&#x27;m sick and NOT an early bird. &quot;Hello?&quot;\nThe woman on the other end was hard to understand. She asked if I had 15 minutes to talk about optimizing my Astra usage. Or Azure; I couldn&#x27;t tell.\nI do have a Microsoft account, but no 365 subscription, and I haven&#x27;t used OpenAI models in a year or two.\nI was concerned! Had someone hacked my account? She had my name right, and said she worked for Microsoft, so I tried to understand why she was calling and what kind of usage she&#x27;d seen associated with my account. She didn&#x27;t have information about that. She kept asking about my company, a name I couldn&#x27;t quite make out. I don&#x27;t have a company, I&#x27;m in a PhD program.\nAfter 10 minutes of probing, it came out that her team had used some sort of Astra tool (unless she was saying Azure) to put me on a call list to talk ab",
+    "trigger": "iso27001",
+    "context": "1 comments",
+    "stage": "inbox",
+    "created": 1796658241000,
+    "discovered": 1796668074161,
+    "score": 45,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50775153",
     "url": "https://news.ycombinator.com/item?id=50775153",
     "name": "@JMiao — Tell HN: Alan Kay's domain, squeakland.org, redirects to a suspicious website",
