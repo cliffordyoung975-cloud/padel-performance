@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_50808548",
+    "url": "https://news.ycombinator.com/item?id=50808548",
+    "name": "@decancode — Ask HN: What will a helpful security tool look like for you",
+    "source": "HackerNews",
+    "snippet": "Ask HN: What will a helpful security tool look like for you\nWith LLMs now being actively used for hunting bugs and exploiting them by malicious actors, and plethora of noise around one or the other popular frameworks getting a 0 day identified in them, what do you think a helpful security tool will look like for you?\nI have been observing across my company, how every single developer is being asked to update dependencies, and sometimes preemptively prioritizing the upgrades irrespective of whether the vulnerabilities even impact the systems or not.\nI have been wondering what will a better cybersecurity tool look like which is considered helpful rather than more noise",
+    "trigger": "starter",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1796739054000,
+    "discovered": 1796751597556,
+    "score": 20,
+    "notes": "",
+    "auto": true
+  },
+  {
+    "id": "hn_50800530",
+    "url": "https://news.ycombinator.com/item?id=50800530",
+    "name": "@gottagocode — Ask HN: (Corporate) What's Your Monthly AI Token Budget?",
+    "source": "HackerNews",
+    "snippet": "Ask HN: (Corporate) What's Your Monthly AI Token Budget?\nWhere I work (cyber security), we each get a $750 monthly budget for AI usage, but there&#x27;s a strong expectation that we should be spending more.\nWe had a new hire today who previously worked at a large entertainment company mention that her monthly AI budget was only $40... Which definitely raised an eyebrow and left me curious if other tech(ish) companies have such a low budget?",
+    "trigger": "starter",
+    "context": "2 comments",
+    "stage": "inbox",
+    "created": 1796676832000,
+    "discovered": 1796751597556,
+    "score": 25,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50796567",
     "url": "https://news.ycombinator.com/item?id=50796567",
     "name": "@directevolve — Waking up to an AI-sourced spam call from Microsoft",
