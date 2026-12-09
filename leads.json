@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_50819910",
+    "url": "https://news.ycombinator.com/item?id=50819910",
+    "name": "@vpaulus — Ask HN: Cybersecurity solution: make everything open source and public",
+    "source": "HackerNews",
+    "snippet": "Ask HN: Cybersecurity solution: make everything open source and public\nI mean, seriously, EVERYTHING.\nWhat if everything were public and open source? What if every data were accessible? You can not steal data that is aleady public. You cannot threaten someone by exposing personal details.\nFor example in Sweden a surprisingly large amount of personal informations is already public: addresses, property ownership, income and taxation, car registrations, and so on. And society functions well, if not perfect.\nSo what it, instead of trying to keep up with the with newly discovered vulnerabilities, we just fundamentally rethink what information and why actually needs to be secret? How much of current cybersecurity problem is a consequence of extreme secrecey itself?",
+    "trigger": "starter",
+    "context": "2 comments",
+    "stage": "inbox",
+    "created": 1796803522000,
+    "discovered": 1796846279383,
+    "score": 20,
+    "notes": "",
+    "auto": true
+  },
+  {
+    "id": "hn_50825954",
+    "url": "https://news.ycombinator.com/item?id=50825954",
+    "name": "@ItsBob — Tell HN: Hargreaves Lansdown has been hacked",
+    "source": "HackerNews",
+    "snippet": "Tell HN: Hargreaves Lansdown has been hacked\nI received an email a short while ago telling me they&#x27;d been hacked.\n&gt; Personal information such as name, date of birth and National Insurance Number, contact information, and HL account information such as balances of holdings have been obtained.\nI&#x27;m pissed! The hackers have everything they need to open bank accounts in my name now!",
+    "trigger": "breach",
+    "context": "1 comments",
+    "stage": "inbox",
+    "created": 1796838843000,
+    "discovered": 1796846288443,
+    "score": 50,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50808548",
     "url": "https://news.ycombinator.com/item?id=50808548",
     "name": "@decancode — Ask HN: What will a helpful security tool look like for you",
