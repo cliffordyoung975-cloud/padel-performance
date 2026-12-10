@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50845138",
+    "url": "https://news.ycombinator.com/item?id=50845138",
+    "name": "@infrahubb — Everything is now AI powered",
+    "source": "HackerNews",
+    "snippet": "Everything is now AI powered\nDoesn&#x27;t it seems that everything forcing everything into AI now? More and more security issues and vulneurabilties are being discovered every single day - likely new companies on the rise developing and promoting about deploying ai powered firewall and security systems to protect every system connected to internet. Support mediums are mostly are ai agents now and AI powered hardwares and devices are on the rise higher than ever and infact i even seen seen cheap local router from unknown brand labled as ai powered which i believe nothing to do with AI at all. Where do you think its going and what will it be like in may be two years....\nmost products nowadays claims to be powered by AI for the most part may have nothing to do with it as most devices may not have computing capacity built into it to provide capability unless expensive subscription tied to it and  probably controlled by vendor&#x27;s properitry AI or wrapper..Labelling products &quot;powere",
+    "trigger": "other",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1796939431000,
+    "discovered": 1796939876747,
+    "score": 20,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50819910",
     "url": "https://news.ycombinator.com/item?id=50819910",
     "name": "@vpaulus — Ask HN: Cybersecurity solution: make everything open source and public",
