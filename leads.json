@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50859500",
+    "url": "https://news.ycombinator.com/item?id=50859500",
+    "name": "@lliu56p — Building the FFmpeg for AI-generated media",
+    "source": "HackerNews",
+    "snippet": "Building the FFmpeg for AI-generated media\nHey HN,\nI’m Li, founder and dev behind Minicut AI (minicut.ai),\nWe&#x27;re trying to make Minicut the FFmpeg for AI-generated media\nHere&#x27;s a quick story on my thought process of iterating on a product in this competitive environment. Honestly, lots of emotional ups and downs in this short period of time and maybe there’s something to be taken from my journey.\nI started building in the AI video space 4 months ago, focused on AI micro-dramas and film\nHad an infinite canvas app that you could use to make viral videos and short dramas\nBut I quickly realized there were about 100 competitors doing the same thing, ranging from huge startups like HF to small open source projects\nWith all of those options available, it didn’t really make sense for users to pay us or for us to keep iterating on the same thing.\nMy mental health plummeted ATP lmfao\n1.5 months ago, we pivoted to a CLI and a local browser app that allows you to “vibe-code” or “vibe-cre",
+    "trigger": "iso27001",
+    "context": "1 comments",
+    "stage": "inbox",
+    "created": 1797024437000,
+    "discovered": 1797029572478,
+    "score": 56,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50845138",
     "url": "https://news.ycombinator.com/item?id=50845138",
     "name": "@infrahubb — Everything is now AI powered",
