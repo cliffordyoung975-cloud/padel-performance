@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50894243",
+    "url": "https://news.ycombinator.com/item?id=50894243",
+    "name": "@ny711 — Ask HN: Is SOC2 necessary in a world of AI agents?",
+    "source": "HackerNews",
+    "snippet": "Ask HN: Is SOC2 necessary in a world of AI agents?\nFeels like all these breaches and vendor security reviews aren&#x27;t enough anymore when AI agents are shipping faster than anyone can keep up with on a security standpoint. Neither SOC 2 nor a vendor security review actually tell you if the vendor you are trusting with your data and your customers is actually exploitable.",
+    "trigger": "iso27001",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1797272108000,
+    "discovered": 1797294807900,
+    "score": 50,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50859500",
     "url": "https://news.ycombinator.com/item?id=50859500",
     "name": "@lliu56p — Building the FFmpeg for AI-generated media",
