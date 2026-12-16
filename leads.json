@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50907751",
+    "url": "https://news.ycombinator.com/item?id=50907751",
+    "name": "@nozzlegear — Sendwithus security incident affecting customer credentials",
+    "source": "HackerNews",
+    "snippet": "Sendwithus security incident affecting customer credentials\nI&#x27;ve got a client using SendWithUs, an email templating&#x2F;testing&#x2F;analytics service. Importantly, they don&#x27;t actually send the emails, they use your ESP credentials to send the templates and a&#x2F;b tests you&#x27;ve set up in their service instead. Last night, I received an email from them that said they&#x27;d been breached; that usernames, encrypted ESP credentials, and salted passwords had been accessed, and that they recommend rotating API keys and credentials.\nThe email is legit, I&#x27;ve verified the DKIM, SPF and DMARC. I was required to reset my password before I could log in to their app, as the email suggested. But as far as I can tell, there&#x27;s no indication anywhere on their website, status page, app or social media that this has happened. The only way you&#x27;d know about it right now is through this email.\nEmail follows:\n---\nDear valued customer,\nOn December 14, 2026, we discovered unaut",
+    "trigger": "iso27001",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1797355480000,
+    "discovered": 1797386067298,
+    "score": 50,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50894243",
     "url": "https://news.ycombinator.com/item?id=50894243",
     "name": "@ny711 — Ask HN: Is SOC2 necessary in a world of AI agents?",
