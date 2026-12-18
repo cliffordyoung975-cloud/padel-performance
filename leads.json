@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_50943808",
+    "url": "https://news.ycombinator.com/item?id=50943808",
+    "name": "@theschmed — Pipedream Workflows will not be restored",
+    "source": "HackerNews",
+    "snippet": "Pipedream Workflows will not be restored\nReceived a few minutes ago in my email:\n————————\nPipedream Workflows Deprecation\nThank you for being a Pipedream customer and for your patience during the downtime of Workflows. We wanted to reach out to let you know that unfortunately, Pipedream Workflows will not be coming back online. We have been able to restore the Workflow export tool so you can transition your workflows.\nPipedream Workflows was previously scheduled to sunset on March 31, 2027, and we know many of you were hoping for more time to migrate. We&#x27;re very sorry for the disruption this causes.\nThroughout the outage, we worked to harden the platform to help protect against future agentic threats. After reviewing the resources and time required to bring Workflows to the elevated security standard we brought the rest of the platform to, we have made the difficult decision to deprecate it now.\nWe are here to support you during this transition, and more details regarding exportin",
+    "trigger": "iso27001",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1797546267000,
+    "discovered": 1797595129417,
+    "score": 45,
+    "notes": "",
+    "auto": true
+  },
+  {
+    "id": "hn_50935823",
+    "url": "https://news.ycombinator.com/item?id=50935823",
+    "name": "@DaShfin — Tell HN: Finland lets police wiretap and search homes with no suspicion of crime",
+    "source": "HackerNews",
+    "snippet": "Tell HN: Finland lets police wiretap and search homes with no suspicion of crime\nSo on Tuesday, Finland&#x27;s parliament passed a constitutional amendment allowing authorities to search and spy on law abiding citizens without suspecting them of a crime\nThe only English article I found is from Yle, the Finnish Broadcasting Company.\nhttps:&#x2F;&#x2F;yle.fi&#x2F;a&#x2F;74-20262474\nIt barely got any media coverage here, and when politicians actually got interviewed about it, they basically argued that secrecy of correspondence only protects criminals. Which is a ridiculous statement because police has always had the power to investigate and spy on criminals and Finland doesn&#x27;t even have judge-signed search warrants (an officer can order a house search on their own if they determine you&#x27;re a suspect).\nOne of the actual quotes from a lawmaker defending it:\n&quot;Our current constitution protects organized crime.&quot;, quote from Finnish article https:&#x2F;&#x2F;yle.fi&#x2F;a&#x",
+    "trigger": "iso27001",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1797515926000,
+    "discovered": 1797595129417,
+    "score": 50,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50907751",
     "url": "https://news.ycombinator.com/item?id=50907751",
     "name": "@nozzlegear — Sendwithus security incident affecting customer credentials",
