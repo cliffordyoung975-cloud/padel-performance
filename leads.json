@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50968983",
+    "url": "https://news.ycombinator.com/item?id=50968983",
+    "name": "@barbariangrunge — Ask HN: How are you securing your web apps these days?",
+    "source": "HackerNews",
+    "snippet": "Ask HN: How are you securing your web apps these days?\nI have two projects im afraid to build right now because im worried about ai hacking.\nI work hard at my app security but ive never been an expert. Im not sure how to keep up with all the new attacks except by having agents scanning for new zero days to do quick emergency patches faster than i can do, and if its going to refuse randomly because of safeguards, i have no idea what to do\nHonestly curious what you all do\n(Also unsure how to keep up with all the breach disclosure emails appearing in my personal inbox)",
+    "trigger": "starter",
+    "context": "1 comments",
+    "stage": "inbox",
+    "created": 1797708238000,
+    "discovered": 1797766746573,
+    "score": 23,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50959200",
     "url": "https://news.ycombinator.com/item?id=50959200",
     "name": "@HNetBha — Modern Problems Require Modern Solutions",
