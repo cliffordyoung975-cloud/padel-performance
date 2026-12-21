@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50990965",
+    "url": "https://news.ycombinator.com/item?id=50990965",
+    "name": "@nautillo — Ask HN: How do you security-test AI-generated apps before deployment?",
+    "source": "HackerNews",
+    "snippet": "Ask HN: How do you security-test AI-generated apps before deployment?\n- Which tools does your team use for penetration testing before each release?\n- How does your team validate authentication, access control, business logic and API security in AI-generated applications?",
+    "trigger": "noexpertise",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1797862873000,
+    "discovered": 1797870633469,
+    "score": 30,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_50968983",
     "url": "https://news.ycombinator.com/item?id=50968983",
     "name": "@barbariangrunge — Ask HN: How are you securing your web apps these days?",
