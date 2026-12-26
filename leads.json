@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_51052163",
+    "url": "https://news.ycombinator.com/item?id=51052163",
+    "name": "@babytech — AI is accelerating cyberattacks. The playbook looks familiar",
+    "source": "HackerNews",
+    "snippet": "AI is accelerating cyberattacks. The playbook looks familiar\nArtificial Intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. But while the number of incidents is multiplying, the tactics being used are very familiar.\n“The attacks are not so sophisticated,” said Lior Div, CEO of AI security startup 7AI. “They are just fast and furious.”\nHackers are entering IT systems because humans remain susceptible to age-old mistakes, like phishing emails and weak passwords.\nWhile AI is intensifying the pace of attacks, Herr said the methods being used are no different from what he’s observed in his roughly three decades in the industry.\nHerr hosted a webinar last week geared toward informing and helping protect retirement account holders and advisors. He’s warning them that the “basics still apply” as hackers harness password leaks and fraudulent email",
+    "trigger": "starter",
+    "context": "4 comments",
+    "stage": "inbox",
+    "created": 1798222264000,
+    "discovered": 1798288019188,
+    "score": 20,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_51010557",
     "url": "https://news.ycombinator.com/item?id=51010557",
     "name": "@bennydog224 — Anthropic is speedrunning the \"trust\" problem",
