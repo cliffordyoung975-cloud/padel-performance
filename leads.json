@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_51096102",
+    "url": "https://news.ycombinator.com/item?id=51096102",
+    "name": "@ibejoeb — Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
+    "source": "HackerNews",
+    "snippet": "Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?\nI&#x27;ve never before gotten a refusal for anything, including network protocol reverse engineering and other things that would be considered taboo these days. Today I got three, all flagged for cybersecurity (with a helpful nudge to sign up for the trusted whatever program.)\n- Investigate deadlock potential arising from manual lock calls through moderately sized pl&#x2F;pgsql program\n- Investigate race condition resulting in duplicate records\n- Investigate connection pool exhaustion condition with prisma client\nPretty much won&#x27;t do anything with a database beyond writing shockingly poor SQL. I haven&#x27;t done much in the database space with the models, but I&#x27;m doing an assessment of a large codebase and I figured it&#x27;d be helpful to cut through the noise.\nThis is either textbook or docs stuff. Look at resource acquisition and release order. Read the config and compare it to the reference. It&#x",
+    "trigger": "iso27001",
+    "context": "2 comments",
+    "stage": "inbox",
+    "created": 1798499619000,
+    "discovered": 1798554817621,
+    "score": 45,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_51052163",
     "url": "https://news.ycombinator.com/item?id=51052163",
     "name": "@babytech — AI is accelerating cyberattacks. The playbook looks familiar",
