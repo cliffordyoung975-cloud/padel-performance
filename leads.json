@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_51112642",
+    "url": "https://news.ycombinator.com/item?id=51112642",
+    "name": "@jawns — What's AI going to annihilate next? Your Christmas break",
+    "source": "HackerNews",
+    "snippet": "What's AI going to annihilate next? Your Christmas break\nFor software engineers, this might be one of the last Christmases where you can reasonably expect to take a couple of weeks off.\nOperating with a skeleton crew used to be feasible for a week or two.\nBut look at all of the companies that have been hacked during this holiday period!  Attackers don&#x27;t care that you want to spend time with your family.  All they see is that defenses are weakened.\nAnd remember, the interconnectedness of things means that even if your systems are relatively secure, the systems of your vendors or supply chain might not be, and that means you might be dragging your keister out of bed anyway to deal with the fires.\nI know I will be advocating for my own engineering org to be better staffed next holiday season.  The days of regularly taking time off at the end of the year may be behind us.  Thanks, AI!",
+    "trigger": "starter",
+    "context": "2 comments",
+    "stage": "inbox",
+    "created": 1798591734000,
+    "discovered": 1798638059600,
+    "score": 25,
+    "notes": "",
+    "auto": true
+  },
+  {
+    "id": "hn_51107971",
+    "url": "https://news.ycombinator.com/item?id=51107971",
+    "name": "@Rabbit504030201 — Hacker News needs to urgently implement multifactor authentication",
+    "source": "HackerNews",
+    "snippet": "Hacker News needs to urgently implement multifactor authentication\nSeems very few want any additional fuctionality out of Hacker News. When I made a thread about it, it saw little traction.\nYeah.\nBut security is very pressing.\nIn this era of AI-accelerated hacking and instant malware, proving that a given user is a given user is even more important than before, and very few can project how much more of a height this vulnerability wave can achieve before we see meaningful declines.\nGitHub has already mandated compulsory MFA for specific group over three years ago, with other corporation following. A policy of companies mandating that a majority of their employees have to adopt MFA for every account they use anywhere, regardless of what it is, ain&#x27;t farfetched. It is nearfetched.\nWould I go as far as mandating MFA for at least some here if I operated this space? No, rather no. I don&#x27;t know, I don&#x27;t work in security. But optional MFA is a must for Hacker News.\nWith previous",
+    "trigger": "noexpertise",
+    "context": "8 comments",
+    "stage": "inbox",
+    "created": 1798569862000,
+    "discovered": 1798638062232,
+    "score": 36,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_51096102",
     "url": "https://news.ycombinator.com/item?id=51096102",
     "name": "@ibejoeb — Ask HN: OpenAI Sol 6.2 (codex) refusal for mundane database tasks. Normal?",
