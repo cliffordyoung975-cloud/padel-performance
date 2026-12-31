@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_51130131",
+    "url": "https://news.ycombinator.com/item?id=51130131",
+    "name": "@sean_the_geek — Tell HN: Security Incident at Zoho",
+    "source": "HackerNews",
+    "snippet": "Tell HN: Security Incident at Zoho\nAnother day, another breach. This time Zoho who provide email and CRM services among other things.\nTwo employees fell victim to social engineering attack. Even in the edge of AI, old social engineering still works.\nOne can say that AI has improved the effectiveness of social engineering.\nWe are writing to inform you about a security incident involving information we hold about you as a Zoho customer.\n*The data you store in your Zoho applications, and the passwords and tokens used to access them, are unaffected. You can continue using our services as usual.*\nPlease take a few minutes to read this notice. It explains what happened and what to do.\n### What happened\nTwo Zoho employees fell victim to a social engineering attack, resulting in the compromise of their work accounts. One of those accounts was used to copy information from the system where we keep our customer records. We have completely shut off that access.\n### What information was exposed\nTh",
+    "trigger": "noexpertise",
+    "context": "0 comments",
+    "stage": "inbox",
+    "created": 1798706634000,
+    "discovered": 1798725251408,
+    "score": 30,
+    "notes": "",
+    "auto": true
+  },
+  {
     "id": "hn_51112642",
     "url": "https://news.ycombinator.com/item?id=51112642",
     "name": "@jawns — What's AI going to annihilate next? Your Christmas break",
